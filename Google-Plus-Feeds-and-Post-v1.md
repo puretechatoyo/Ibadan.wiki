@@ -1,0 +1,4 @@
+Google Plus Feeds and Post v1
+
+* [playframework](https://www.playframework.com/)
+* [Future of Programming - Rise of the Scientific Programmer (and fall of the craftsman](http://byterot.blogspot.com/2015/01/future-of-programming-rise-of-the-scientific-developer-bigdata-datascience-machine-learning-and-fall-of-the-craftsman.html)
