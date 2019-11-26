@@ -54,3 +54,9 @@ Welcome to the Ibadan wiki!
 * flux pattern angular
 
 * https://www.google.com/search?rlz=1C1GCEU_enGB854GB854&ei=XlluXafcMJKdgQbIg7X4Dg&q=flux+pattern+angular&oq=Flux+patt&gs_l=psy-ab.1.2.0l10.21947.23294..26314...0.2..0.88.287.5......0....1..gws-wiz.......0i71j0i67i70i249j0i67j0i131i67j0i131.1uYTQUJN9HA
+
+
+***
+
+* lease cars
+* https://www.google.com/search?q=lease+cars&rlz=1C1GCEU_enGB854GB854&oq=lease&aqs=chrome.1.69i57j0l5.8008j0j7&sourceid=chrome&ie=UTF-8
