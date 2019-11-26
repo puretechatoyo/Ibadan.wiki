@@ -6,3 +6,6 @@
 * https://www.freecodecamp.org/news/what-are-the-top-functional-programming-languages-for-web-app-development-in-2020/amp/
 * https://www.freecodecamp.org/news
 * https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/
+* https://raygun.com/blog/popular-java-frameworks/
+* https://www.jhipster.tech/
+* https://www.spingular.com/#/
